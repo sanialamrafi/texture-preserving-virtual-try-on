@@ -22,7 +22,13 @@ The recorded run used GPU `0`, batch size `1`, seed `321`, and image dimensions 
 
 ## Results
 
-The three files in `outputs/` are representative exported inference grids for a patterned garment, a polka-dot garment, and a white graphic tee. They show input/preparation and generated-result views from the run. They are qualitative examples and do not establish a benchmark or population-level performance.
+The files in `outputs/` are representative exported inference grids for a patterned garment, a polka-dot garment, and a white graphic tee. They show input/preparation and generated-result views from the run. They are qualitative examples and do not establish a benchmark or population-level performance.
+
+| Patterned garment | Polka-dot garment | White graphic tee |
+|---|---|---|
+| ![Patterned garment inference grid](outputs/patterned-garment-inference-grid.jpg) | ![Polka-dot garment inference grid](outputs/polka-dot-garment-inference-grid.jpg) | ![White tee inference grid](outputs/white-tee-inference-grid.jpg) |
+
+The separate person and garment input examples are in `images/`; the grids are kept in `outputs/`.
 
 ## Upstream sources and attribution
 
